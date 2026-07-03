@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Number Guesser</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        <i class="fa-solid fa-robot"></i>
+        AI Number Guesser
+    </h1>
+
+    <p class="subtitle">
+        Guess the secret number between <b>1</b> and <b>100</b>
+    </p>
+
+    <!-- Statistics -->
+
+    <div class="stats">
+
+        <div class="box">
+            <h3>Attempts</h3>
+            <span id="attempts">10</span>
+        </div>
+
+        <div class="box">
+            <h3>Score</h3>
+            <span id="score">100</span>
+        </div>
+
+        <div class="box">
+            <h3>Timer</h3>
+            <span id="timer">00:00</span>
+        </div>
+
+    </div>
+
+    <!-- Input -->
+
+    <div class="input-area">
+
+        <input
+            type="number"
+            id="guessInput"
+            placeholder="Enter your guess"
+            autocomplete="off">
+
+        <button onclick="checkGuess()">
+            <i class="fa-solid fa-paper-plane"></i>
+            Guess
+        </button>
+
+    </div>
+
+    <!-- Result -->
+
+    <p id="result">
+        🍀 Good Luck!
+    </p>
+
+    <!-- Guess History -->
+
+    <div class="history">
+
+        <h3>
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            Previous Guesses
+        </h3>
+
+        <div id="guessHistory">
+            No guesses yet
+        </div>
+
+    </div>
+
+    <!-- New Game -->
+
+    <button class="newGame" onclick="newGame()">
+
+        <i class="fa-solid fa-rotate-right"></i>
+
+        New Game
+
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
